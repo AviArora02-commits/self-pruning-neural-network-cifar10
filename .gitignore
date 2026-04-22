@@ -7,6 +7,5 @@ __pycache__/
 data/
 checkpoints/
 outputs/*/
-figures/*.png
 *.pt
 *.pth
