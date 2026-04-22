@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+data/
+checkpoints/
+outputs/*/
+figures/*.png
+*.pt
+*.pth

@@ -1,0 +1,16 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="320" rx="28" fill="#071013"/>
+  <path d="M0 246C132 205 207 268 345 225C500 177 581 73 756 94C926 114 1017 226 1200 165V320H0V246Z" fill="#235789"/>
+  <path d="M0 282C166 238 247 286 391 254C564 215 672 142 823 155C979 168 1055 250 1200 210V320H0V282Z" fill="#F1D302"/>
+  <g opacity="0.9">
+    <circle cx="848" cy="80" r="5" fill="#F1D302"/>
+    <circle cx="898" cy="116" r="5" fill="#ED1C24"/>
+    <circle cx="948" cy="76" r="5" fill="#F1D302"/>
+    <circle cx="998" cy="126" r="5" fill="#ED1C24"/>
+    <circle cx="1048" cy="92" r="5" fill="#F1D302"/>
+    <path d="M848 80L898 116L948 76L998 126L1048 92" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="72" y="125" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="800">Adaptive Sparse Mixer</text>
+  <text x="75" y="174" fill="#D8DEE9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24">Learnable weight gates for compact CIFAR-10 classification</text>
+  <text x="75" y="226" fill="#071013" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">artifact-first • original implementation • reproducible pruning audit</text>
+</svg>
